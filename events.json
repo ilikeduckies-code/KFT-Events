@@ -1,15 +1,39 @@
 [
   {
-    "id": "117662747996357461",
+    "id": "117680278535880927",
     "name": "Kung Fu Tea - Huntington Hills - Friday Night Learn-to-Play Event",
-    "start": "2026-11-28T00:30:00Z",
-    "startLocal": "Fri Nov 27, 6:30 PM",
+    "start": "2026-12-05T00:30:00Z",
+    "startLocal": "Fri Dec 04, 6:30 PM",
     "price": "Free",
-    "registered": 8,
+    "registered": 0,
     "capacity": 12,
     "format": "CONSTRUCTED",
     "type": "LEARN_TO_PLAY",
-    "url": "https://playriftbound.com/en-US/events/117662747996357461"
+    "url": "https://playriftbound.com/en-US/events/117680278535880927"
+  },
+  {
+    "id": "117680270448803856",
+    "name": "Kung Fu Tea - Huntington Hills - Tuesday Night Casual Nexus Nights",
+    "start": "2026-12-09T00:30:00Z",
+    "startLocal": "Tue Dec 08, 6:30 PM",
+    "price": "$5.00 CAD",
+    "registered": 0,
+    "capacity": 12,
+    "format": "CONSTRUCTED",
+    "type": "NEXUS_NIGHT",
+    "url": "https://playriftbound.com/en-US/events/117680270448803856"
+  },
+  {
+    "id": "117707552376138924",
+    "name": "Kung Fu Tea - Huntington Hills - Friday Night Learn-to-Play Event",
+    "start": "2026-12-12T00:30:00Z",
+    "startLocal": "Fri Dec 11, 6:30 PM",
+    "price": "Free",
+    "registered": 0,
+    "capacity": 12,
+    "format": "CONSTRUCTED",
+    "type": "LEARN_TO_PLAY",
+    "url": "https://playriftbound.com/en-US/events/117707552376138924"
   },
   {
     "id": "117520917658108467",
