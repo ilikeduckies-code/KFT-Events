@@ -39,6 +39,22 @@
       "hash": "793ac61be92dc838b8f8745a5c126b2e8ea7e7d6df44fafb40243de160e17b5a",
       "message_id": "1577400318277197876",
       "missing": 0
+    },
+    "117742466567050485": {
+      "name": "Kung Fu Tea - Huntington Hills - Friday Night Learn-to-Play Event",
+      "url": "https://playriftbound.com/en-US/events/117742466567050485",
+      "start": "2026-12-12T00:30:00Z",
+      "hash": "2c5939b4300eef29bac478c9833a785b36b6a7c9c9c849a2bd800e237f99b963",
+      "message_id": "1579314032165388362",
+      "missing": 0
+    },
+    "117742463939584177": {
+      "name": "Kung Fu Tea - Huntington Hills - Tuesday Night Casual Nexus Nights",
+      "url": "https://playriftbound.com/en-US/events/117742463939584177",
+      "start": "2026-12-16T00:30:00Z",
+      "hash": "e9c502dd58e721253e4a1aff857a19327710ccffe1d2871fedbe6fc6798132be",
+      "message_id": "1579314040080179443",
+      "missing": 0
     }
   }
 }
