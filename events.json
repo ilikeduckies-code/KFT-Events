@@ -17,23 +17,11 @@
     "start": "2026-12-12T00:30:00Z",
     "startLocal": "Fri Dec 11, 6:30 PM",
     "price": "Free",
-    "registered": 1,
+    "registered": 2,
     "capacity": 12,
     "format": "CONSTRUCTED",
     "type": "LEARN_TO_PLAY",
     "url": "https://playriftbound.com/en-US/events/117707552376138924"
-  },
-  {
-    "id": "117742466567050485",
-    "name": "Kung Fu Tea - Huntington Hills - Friday Night Learn-to-Play Event",
-    "start": "2026-12-12T00:30:00Z",
-    "startLocal": "Fri Dec 11, 6:30 PM",
-    "price": "Free",
-    "registered": 0,
-    "capacity": 12,
-    "format": "CONSTRUCTED",
-    "type": "LEARN_TO_PLAY",
-    "url": "https://playriftbound.com/en-US/events/117742466567050485"
   },
   {
     "id": "117742463939584177",
