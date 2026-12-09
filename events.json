@@ -1,17 +1,5 @@
 [
   {
-    "id": "117680270448803856",
-    "name": "Kung Fu Tea - Huntington Hills - Tuesday Night Casual Nexus Nights",
-    "start": "2026-12-09T00:30:00Z",
-    "startLocal": "Tue Dec 08, 6:30 PM",
-    "price": "$5.00 CAD",
-    "registered": 2,
-    "capacity": 12,
-    "format": "CONSTRUCTED",
-    "type": "NEXUS_NIGHT",
-    "url": "https://playriftbound.com/en-US/events/117680270448803856"
-  },
-  {
     "id": "117707552376138924",
     "name": "Kung Fu Tea - Huntington Hills - Friday Night Learn-to-Play Event",
     "start": "2026-12-12T00:30:00Z",
