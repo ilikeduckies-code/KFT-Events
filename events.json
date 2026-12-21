@@ -5,7 +5,7 @@
     "start": "2026-12-23T00:30:00Z",
     "startLocal": "Tue Dec 22, 6:30 PM",
     "price": "Free",
-    "registered": 0,
+    "registered": 1,
     "capacity": 12,
     "format": "CONSTRUCTED",
     "type": "NEXUS_NIGHT",
