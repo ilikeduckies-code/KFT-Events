@@ -14,6 +14,7 @@ STATE_FILE = "state.json"
 ONEPIECE_FILE = "onepiece_events.json"   # edited by hand; Bandai does not allow bots to read its event data
 ONEPIECE_POST_DAYS = 14   # post to Discord this many days ahead, so a season of events does not flood the channel
 SIG_KEYS = ["name", "start", "price", "capacity", "format", "type", "url"]
+POST_HOURS = range(9, 21)   # new Discord posts only 9am to 9pm Calgary time; edits and removals notify nobody, so they run any time
 MISSES_BEFORE_CANCELLED = 3   # runs hourly, so ~3 hours unlisted before we say "cancelled"
 
 SESSION = requests.Session()
@@ -155,7 +156,7 @@ def discord_sync(events, state):
     known = state.setdefault("events", {})
     current = {e["id"]: e for e in events}
     now = datetime.now(timezone.utc)
-    posted = edited = deleted = cancelled = 0
+    posted = edited = deleted = cancelled = held = 0
 
     for eid, e in current.items():
         sig = hashlib.sha256(json.dumps({k: e[k] for k in SIG_KEYS}, sort_keys=True).encode()).hexdigest()
@@ -164,6 +165,9 @@ def discord_sync(events, state):
         keep = {"name": e["name"], "url": e["url"], "start": e["start"]}
         if mid and prev.get("hash") == sig and not prev.get("cancelled"):
             known[eid] = {**keep, "hash": sig, "message_id": mid, "missing": 0}
+            continue
+        if not mid and now.astimezone(TZ).hour not in POST_HOURS:
+            held += 1   # not recorded in state, so the first run after 9am posts it
             continue
         new_mid = send(hook, {"embeds": [event_embed(e)]}, mid)
         posted += 0 if mid and new_mid == mid else 1
@@ -190,7 +194,7 @@ def discord_sync(events, state):
             cancelled += 1
             time.sleep(1)
 
-    print(f"Discord: {posted} posted, {edited} edited, {deleted} deleted, {cancelled} marked cancelled")
+    print(f"Discord: {posted} posted, {edited} edited, {deleted} deleted, {cancelled} marked cancelled, {held} held until 9am")
     return state
 
 # ---------- Sources ----------
