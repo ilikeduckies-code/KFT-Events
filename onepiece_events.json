@@ -1,0 +1,15 @@
+[
+  {"name": "One Piece Store Tournament", "start": "2027-01-03 13:00", "price": "Free", "capacity": 12, "type": "STORE_TOURNAMENT", "format": "STANDARD", "url": "https://www.bandai-tcg-plus.com/event/9782067"},
+  {"name": "One Piece Store Tournament", "start": "2027-01-10 13:00", "price": "Free", "capacity": 12, "type": "STORE_TOURNAMENT", "format": "STANDARD", "url": "https://www.bandai-tcg-plus.com/event/9782068"},
+  {"name": "One Piece Pirates Party 2027 Vol.1", "start": "2027-01-17 13:00", "price": "$5.00 CAD", "capacity": 8, "type": "PIRATES_PARTY", "format": "LIMITED_DECK_BATTLE", "url": "https://www.bandai-tcg-plus.com/event/9538950"},
+  {"name": "One Piece Pirates Party 2027 Vol.1", "start": "2027-01-24 13:00", "price": "$5.00 CAD", "capacity": 8, "type": "PIRATES_PARTY", "format": "LIMITED_DECK_BATTLE", "url": "https://www.bandai-tcg-plus.com/event/9538951"},
+  {"name": "One Piece Store Tournament", "start": "2027-01-31 13:00", "price": "Free", "capacity": 12, "type": "STORE_TOURNAMENT", "format": "STANDARD", "url": "https://www.bandai-tcg-plus.com/event/9782069"},
+  {"name": "One Piece Store Tournament", "start": "2027-02-07 13:00", "price": "Free", "capacity": 12, "type": "STORE_TOURNAMENT", "format": "STANDARD", "url": "https://www.bandai-tcg-plus.com/event/9782070"},
+  {"name": "One Piece Store Tournament", "start": "2027-02-14 13:00", "price": "Free", "capacity": 12, "type": "STORE_TOURNAMENT", "format": "STANDARD", "url": "https://www.bandai-tcg-plus.com/event/9782071"},
+  {"name": "One Piece Store Tournament", "start": "2027-02-21 13:00", "price": "Free", "capacity": 12, "type": "STORE_TOURNAMENT", "format": "STANDARD", "url": "https://www.bandai-tcg-plus.com/event/9782072"},
+  {"name": "One Piece Store Tournament", "start": "2027-02-28 13:00", "price": "Free", "capacity": 12, "type": "STORE_TOURNAMENT", "format": "STANDARD", "url": "https://www.bandai-tcg-plus.com/event/9782073"},
+  {"name": "One Piece Store Tournament", "start": "2027-03-07 13:00", "price": "Free", "capacity": 12, "type": "STORE_TOURNAMENT", "format": "STANDARD", "url": "https://www.bandai-tcg-plus.com/event/9782074"},
+  {"name": "One Piece Store Tournament", "start": "2027-03-14 13:00", "price": "Free", "capacity": 12, "type": "STORE_TOURNAMENT", "format": "STANDARD", "url": "https://www.bandai-tcg-plus.com/event/9782075"},
+  {"name": "One Piece Store Tournament", "start": "2027-03-21 13:00", "price": "Free", "capacity": 12, "type": "STORE_TOURNAMENT", "format": "STANDARD", "url": "https://www.bandai-tcg-plus.com/event/9782076"},
+  {"name": "One Piece Store Tournament", "start": "2027-03-28 13:00", "price": "Free", "capacity": 12, "type": "STORE_TOURNAMENT", "format": "STANDARD", "url": "https://www.bandai-tcg-plus.com/event/9782077"}
+]
