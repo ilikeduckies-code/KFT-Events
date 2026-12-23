@@ -31,6 +31,14 @@
       "hash": "a600c165d459dba6be9e47a2d4e98f50ac24f4f3633800a19911dc0143efec13",
       "message_id": "1582357206647578768",
       "missing": 0
+    },
+    "op-9782067": {
+      "name": "One Piece Store Tournament",
+      "url": "https://www.bandai-tcg-plus.com/event/9782067",
+      "start": "2027-01-03T19:00:00Z",
+      "hash": "a17849af67d04324d24228782d27ea8247e662a368b0ba9a0c906d7bdb919bc7",
+      "message_id": "1585192561864220705",
+      "missing": 0
     }
   }
 }

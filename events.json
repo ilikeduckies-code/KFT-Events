@@ -1,5 +1,17 @@
 [
   {
+    "id": "op-9782067",
+    "game": "One Piece",
+    "name": "One Piece Store Tournament",
+    "start": "2027-01-03T19:00:00Z",
+    "startLocal": "Sun Jan 03, 1:00 PM",
+    "price": "Free",
+    "capacity": 12,
+    "format": "STANDARD",
+    "type": "STORE_TOURNAMENT",
+    "url": "https://www.bandai-tcg-plus.com/event/9782067"
+  },
+  {
     "id": "117788831083013988",
     "name": "Kung Fu Tea - Huntington Hills - Friday Night Learn-to-Play Event",
     "start": "2027-01-09T00:30:00Z",
@@ -10,6 +22,30 @@
     "format": "CONSTRUCTED",
     "type": "LEARN_TO_PLAY",
     "url": "https://playriftbound.com/en-US/events/117788831083013988"
+  },
+  {
+    "id": "op-9782068",
+    "game": "One Piece",
+    "name": "One Piece Store Tournament",
+    "start": "2027-01-10T19:00:00Z",
+    "startLocal": "Sun Jan 10, 1:00 PM",
+    "price": "Free",
+    "capacity": 12,
+    "format": "STANDARD",
+    "type": "STORE_TOURNAMENT",
+    "url": "https://www.bandai-tcg-plus.com/event/9782068"
+  },
+  {
+    "id": "op-9538950",
+    "game": "One Piece",
+    "name": "One Piece Pirates Party 2027 Vol.1",
+    "start": "2027-01-17T19:00:00Z",
+    "startLocal": "Sun Jan 17, 1:00 PM",
+    "price": "$5.00 CAD",
+    "capacity": 8,
+    "format": "LIMITED_DECK_BATTLE",
+    "type": "PIRATES_PARTY",
+    "url": "https://www.bandai-tcg-plus.com/event/9538950"
   },
   {
     "id": "117520917658108467",
@@ -36,6 +72,54 @@
     "url": "https://playriftbound.com/en-US/events/117520921219518178"
   },
   {
+    "id": "op-9538951",
+    "game": "One Piece",
+    "name": "One Piece Pirates Party 2027 Vol.1",
+    "start": "2027-01-24T19:00:00Z",
+    "startLocal": "Sun Jan 24, 1:00 PM",
+    "price": "$5.00 CAD",
+    "capacity": 8,
+    "format": "LIMITED_DECK_BATTLE",
+    "type": "PIRATES_PARTY",
+    "url": "https://www.bandai-tcg-plus.com/event/9538951"
+  },
+  {
+    "id": "op-9782069",
+    "game": "One Piece",
+    "name": "One Piece Store Tournament",
+    "start": "2027-01-31T19:00:00Z",
+    "startLocal": "Sun Jan 31, 1:00 PM",
+    "price": "Free",
+    "capacity": 12,
+    "format": "STANDARD",
+    "type": "STORE_TOURNAMENT",
+    "url": "https://www.bandai-tcg-plus.com/event/9782069"
+  },
+  {
+    "id": "op-9782070",
+    "game": "One Piece",
+    "name": "One Piece Store Tournament",
+    "start": "2027-02-07T19:00:00Z",
+    "startLocal": "Sun Feb 07, 1:00 PM",
+    "price": "Free",
+    "capacity": 12,
+    "format": "STANDARD",
+    "type": "STORE_TOURNAMENT",
+    "url": "https://www.bandai-tcg-plus.com/event/9782070"
+  },
+  {
+    "id": "op-9782071",
+    "game": "One Piece",
+    "name": "One Piece Store Tournament",
+    "start": "2027-02-14T19:00:00Z",
+    "startLocal": "Sun Feb 14, 1:00 PM",
+    "price": "Free",
+    "capacity": 12,
+    "format": "STANDARD",
+    "type": "STORE_TOURNAMENT",
+    "url": "https://www.bandai-tcg-plus.com/event/9782071"
+  },
+  {
     "id": "117522248373604555",
     "name": "Kung Fu Tea - Huntington Hills - Legacy Nexus Cup",
     "start": "2027-02-20T00:30:00Z",
@@ -46,5 +130,77 @@
     "format": "CONSTRUCTED",
     "type": "NEXUS_CUP",
     "url": "https://playriftbound.com/en-US/events/117522248373604555"
+  },
+  {
+    "id": "op-9782072",
+    "game": "One Piece",
+    "name": "One Piece Store Tournament",
+    "start": "2027-02-21T19:00:00Z",
+    "startLocal": "Sun Feb 21, 1:00 PM",
+    "price": "Free",
+    "capacity": 12,
+    "format": "STANDARD",
+    "type": "STORE_TOURNAMENT",
+    "url": "https://www.bandai-tcg-plus.com/event/9782072"
+  },
+  {
+    "id": "op-9782073",
+    "game": "One Piece",
+    "name": "One Piece Store Tournament",
+    "start": "2027-02-28T19:00:00Z",
+    "startLocal": "Sun Feb 28, 1:00 PM",
+    "price": "Free",
+    "capacity": 12,
+    "format": "STANDARD",
+    "type": "STORE_TOURNAMENT",
+    "url": "https://www.bandai-tcg-plus.com/event/9782073"
+  },
+  {
+    "id": "op-9782074",
+    "game": "One Piece",
+    "name": "One Piece Store Tournament",
+    "start": "2027-03-07T19:00:00Z",
+    "startLocal": "Sun Mar 07, 1:00 PM",
+    "price": "Free",
+    "capacity": 12,
+    "format": "STANDARD",
+    "type": "STORE_TOURNAMENT",
+    "url": "https://www.bandai-tcg-plus.com/event/9782074"
+  },
+  {
+    "id": "op-9782075",
+    "game": "One Piece",
+    "name": "One Piece Store Tournament",
+    "start": "2027-03-14T19:00:00Z",
+    "startLocal": "Sun Mar 14, 1:00 PM",
+    "price": "Free",
+    "capacity": 12,
+    "format": "STANDARD",
+    "type": "STORE_TOURNAMENT",
+    "url": "https://www.bandai-tcg-plus.com/event/9782075"
+  },
+  {
+    "id": "op-9782076",
+    "game": "One Piece",
+    "name": "One Piece Store Tournament",
+    "start": "2027-03-21T19:00:00Z",
+    "startLocal": "Sun Mar 21, 1:00 PM",
+    "price": "Free",
+    "capacity": 12,
+    "format": "STANDARD",
+    "type": "STORE_TOURNAMENT",
+    "url": "https://www.bandai-tcg-plus.com/event/9782076"
+  },
+  {
+    "id": "op-9782077",
+    "game": "One Piece",
+    "name": "One Piece Store Tournament",
+    "start": "2027-03-28T19:00:00Z",
+    "startLocal": "Sun Mar 28, 1:00 PM",
+    "price": "Free",
+    "capacity": 12,
+    "format": "STANDARD",
+    "type": "STORE_TOURNAMENT",
+    "url": "https://www.bandai-tcg-plus.com/event/9782077"
   }
 ]
