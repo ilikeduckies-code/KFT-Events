@@ -1,5 +1,17 @@
 [
   {
+    "id": "117834660216809221",
+    "name": "Kung Fu Tea - Huntington Hills - Tuesday Night Casual Nexus Nights",
+    "start": "2026-12-30T00:30:00Z",
+    "startLocal": "Tue Dec 29, 6:30 PM",
+    "price": "Free",
+    "registered": 0,
+    "capacity": 12,
+    "format": "CONSTRUCTED",
+    "type": "NEXUS_NIGHT",
+    "url": "https://playriftbound.com/en-US/events/117834660216809221"
+  },
+  {
     "id": "op-9782067",
     "game": "One Piece",
     "name": "One Piece Store Tournament",
@@ -10,6 +22,18 @@
     "format": "STANDARD",
     "type": "STORE_TOURNAMENT",
     "url": "https://www.bandai-tcg-plus.com/event/9782067"
+  },
+  {
+    "id": "117834662117507054",
+    "name": "Kung Fu Tea - Huntington Hills - Tuesday Night Casual Nexus Nights",
+    "start": "2027-01-06T00:30:00Z",
+    "startLocal": "Tue Jan 05, 6:30 PM",
+    "price": "Free",
+    "registered": 0,
+    "capacity": 12,
+    "format": "CONSTRUCTED",
+    "type": "NEXUS_NIGHT",
+    "url": "https://playriftbound.com/en-US/events/117834662117507054"
   },
   {
     "id": "117788831083013988",
