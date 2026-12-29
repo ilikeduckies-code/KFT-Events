@@ -52,7 +52,7 @@
       "name": "Kung Fu Tea - Huntington Hills - Tuesday Night Casual Nexus Nights",
       "url": "https://playriftbound.com/en-US/events/117834662117507054",
       "start": "2027-01-06T00:30:00Z",
-      "hash": "952f6c846db68a3b717b5e3aab8eb51088f0ef6643f83adcf1c86b7c7a837a88",
+      "hash": "618d17a427be9b45fdea553b566f04521feb5ec43bc92b5196a78115827ffd2d",
       "message_id": "1585321930641252352",
       "missing": 0
     },
@@ -62,6 +62,14 @@
       "start": "2027-01-10T19:00:00Z",
       "hash": "18b54d9923fbd5bcaab704ed184f74ff242787a3d3fa2bd72e42db5d26e2ef7d",
       "message_id": "1586830816078594101",
+      "missing": 0
+    },
+    "117871831717855245": {
+      "name": "Kung Fu Tea - Huntington Hills - Tuesday Night Casual Nexus Nights",
+      "url": "https://playriftbound.com/en-US/events/117871831717855245",
+      "start": "2027-01-13T00:30:00Z",
+      "hash": "ca48974e3866fa54bc5a6f99549a31bcc8c14b718028bf44d716ef1674cab5ef",
+      "message_id": "1587613198264041614",
       "missing": 0
     }
   }

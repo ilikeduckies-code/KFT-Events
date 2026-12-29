@@ -5,7 +5,7 @@
     "start": "2026-12-30T00:30:00Z",
     "startLocal": "Tue Dec 29, 6:30 PM",
     "price": "Free",
-    "registered": 13,
+    "registered": 10,
     "capacity": 14,
     "format": "CONSTRUCTED",
     "type": "NEXUS_NIGHT",
@@ -30,7 +30,7 @@
     "startLocal": "Tue Jan 05, 6:30 PM",
     "price": "Free",
     "registered": 1,
-    "capacity": 12,
+    "capacity": 14,
     "format": "CONSTRUCTED",
     "type": "NEXUS_NIGHT",
     "url": "https://playriftbound.com/en-US/events/117834662117507054"
@@ -58,6 +58,18 @@
     "format": "STANDARD",
     "type": "STORE_TOURNAMENT",
     "url": "https://www.bandai-tcg-plus.com/event/9782068"
+  },
+  {
+    "id": "117871831717855245",
+    "name": "Kung Fu Tea - Huntington Hills - Tuesday Night Casual Nexus Nights",
+    "start": "2027-01-13T00:30:00Z",
+    "startLocal": "Tue Jan 12, 6:30 PM",
+    "price": "Free",
+    "registered": 0,
+    "capacity": 14,
+    "format": "CONSTRUCTED",
+    "type": "NEXUS_NIGHT",
+    "url": "https://playriftbound.com/en-US/events/117871831717855245"
   },
   {
     "id": "op-9538950",
